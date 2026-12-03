@@ -6,38 +6,46 @@ nav:
 ---
 
 ### 2026
-:page_facing_up: Facchiano, S, Lenssen, JE, Schiele, B, Stammer, W, Galasso, F\*, Fischer, J\*, ***Steering Fields: Adaptive Vector Fields for Safe Image Generation and Beyond*** accepted at NeurIPS 2026. \[[preprint](https://arxiv.org/abs/2609.39573)\] \[[project page](https://simonefacchiano.github.io/steeringfields-projectpage/)\]\
+:page_facing_up: Facchiano, S, Lenssen, JE, Schiele, B, Stammer, W, Galasso, F\*, Fischer, J\*, ***Steering Fields: Adaptive Vector Fields for Safe Image Generation and Beyond*** NeurIPS 2026. \[[preprint](https://arxiv.org/abs/2609.39573)\] \[[project page](https://simonefacchiano.github.io/steeringfields-projectpage/)\]\
 \*equal contribution
 
-:page_facing_up: Pham, N, Wewer, C, Schiele, B, Fischer, J\*, Lenssen, JE\*, ***TrackTok: Object-Centric Video Tokenization with Semantically Persistent Tokens*** accepted at NeurIPS 2026. \[[preprint](https://arxiv.org/abs/2610.33857v1)\]\
+:page_facing_up: Pham, N, Wewer, C, Schiele, B, Fischer, J\*, Lenssen, JE\*, ***TrackTok: Object-Centric Video Tokenization with Semantically Persistent Tokens*** NeurIPS 2026. \[[preprint](https://arxiv.org/abs/2610.33857v1)\]\
 \*equal contribution
 
-:page_facing_up: Suhas, S, Das, A, Fischer, J, ***OneScene-Bench: Do Vision-Language Models Integrate Evidence Across Views?*** accepted at NeurIPS VLM4RWS workshop 2026. \[[PDF](https://arxiv.org/pdf/2610.38926v1)\] \[[code](https://github.com/swathisuhas/OneScene-Bench)\]
+:page_facing_up: Wittenmayer, K, Rao, S, Parchami-Araghi, A, Schiele, B, Fischer, J, ***CFM: Language-aligned Concept Foundation Model for Vision*** ECCV 2026. \[[Article](https://arxiv.org/abs/2601.13798)\] \[[code](https://github.com/kawi19/Insight)\]
 
-:page_facing_up: Wittenmayer, K, Rao, S, Parchami-Araghi, A, Schiele, B, Fischer, J, ***CFM: Language-aligned Concept Foundation Model for Vision*** accepted at ECCV 2026. \[[Article](https://arxiv.org/abs/2601.13798)\] \[[code](https://github.com/kawi19/Insight)\]
+:page_facing_up: Żukowska, N, Stammer, W, Schiele, B, Fischer, J, ***Seeing Through Circuits: Faithful Mechanistic Interpretability for Vision Transformers*** ECCV 2026. \[[Article](https://link.springer.com/chapter/10.1007/978-3-032-37393-9_11)\]
 
-:page_facing_up: Żukowska, N, Stammer, W, Schiele, B, Fischer, J, ***Seeing Through Circuits: Faithful Mechanistic Interpretability for Vision Transformers*** accepted at ECCV 2026. \[[Article](https://link.springer.com/chapter/10.1007/978-3-032-37393-9_11)\]
+:page_facing_up: Walter, NP, Vreeken, J, Fischer, J, ***Hidden in Plain Sight – Class Competition Focuses Attribution Maps*** ICML 2026. \[[PDF](https://openreview.net/forum?id=DSZ36ji3Y6)\] \[[project page](https://nilspwalter.github.io/var-page/)\]
 
-:page_facing_up: Walter, NP, Vreeken, J, Fischer, J, ***Hidden in Plain Sight – Class Competition Focuses Attribution Maps*** accepted at ICML 2026. \[[PDF](https://openreview.net/forum?id=DSZ36ji3Y6)\] \[[project page](https://nilspwalter.github.io/var-page/)\]
-
-:page_facing_up: Anani, A, Lorenz, T, Schiele, B, Fritz, M\*, Fischer, J\*, ***Certified Circuits: Stability Guarantees for Mechanistic Circuits*** accepted at ICML 2026. \[[preprint](https://arxiv.org/abs/2602.22968)\] \[[project page](https://alaaanani.github.io/certified-circuits)\]\
+:page_facing_up: Anani, A, Lorenz, T, Schiele, B, Fritz, M\*, Fischer, J\*, ***Certified Circuits: Stability Guarantees for Mechanistic Circuits*** ICML 2026. \[[preprint](https://arxiv.org/abs/2602.22968)\] \[[project page](https://alaaanani.github.io/certified-circuits)\]\
 \*equal contribution
 
-:page_facing_up: Paulus, L, Fischer, J, Vreeken, J, ***Differentiably Discovering Sets of Rules*** accepted at KDD 2026. \[[Article](https://dl.acm.org/doi/10.1145/3770855.3817887)\]
+:page_facing_up: Paulus, L, Fischer, J, Vreeken, J, ***Differentiably Discovering Sets of Rules*** KDD 2026. \[[Article](https://dl.acm.org/doi/10.1145/3770855.3817887)\]
 
-:page_facing_up: Sammani, F, Fischer, J, Deligiannis, N, ***CLIP-Free, Label Free, Unsupervised Concept Bottleneck Models*** accepted at CVPR Findings 2026. \[[PDF](https://openaccess.thecvf.com/content/CVPR2026F/papers/Sammani_CLIP-Free_Label_Free_Unsupervised_Concept_Bottleneck_Models_CVPRF_2026_paper.pdf)\]
+:page_facing_up: Sammani, F, Fischer, J, Deligiannis, N, ***CLIP-Free, Label Free, Unsupervised Concept Bottleneck Models*** CVPR Findings 2026. \[[PDF](https://openaccess.thecvf.com/content/CVPR2026F/papers/Sammani_CLIP-Free_Label_Free_Unsupervised_Concept_Bottleneck_Models_CVPRF_2026_paper.pdf)\]
 
-:page_facing_up: Pham, N, Schiele, B, Kortylewski, A\*, Fischer, J\*, ***Escaping Plato's Cave: Robust Conceptual Reasoning through Interpretable 3D Neural Object Volumes*** accepted at ICLR 2026. \[[preprint](https://arxiv.org/abs/2503.13429)\] \[[project page](https://phamleyennhi.github.io/cave/)\]\
+:page_facing_up: Pham, N, Schiele, B, Kortylewski, A\*, Fischer, J\*, ***Escaping Plato's Cave: Robust Conceptual Reasoning through Interpretable 3D Neural Object Volumes*** ICLR 2026. \[[preprint](https://arxiv.org/abs/2503.13429)\] \[[project page](https://phamleyennhi.github.io/cave/)\]\
 \*equal contribution
 
-:page_facing_up: Görgün, A‡, Sammani, F‡, Deligiannis, N, Schiele, B, Fischer, J, ***Temporal Concept Dynamics In Diffusion Models Via Prompt-Conditioned Interventions*** accepted at ICLR 2026. \[[preprint](https://arxiv.org/pdf/2512.08486)\] \[[project page](https://adagorgun.github.io/PCI-Project/)\]\
+:page_facing_up: Görgün, A‡, Sammani, F‡, Deligiannis, N, Schiele, B, Fischer, J, ***Temporal Concept Dynamics In Diffusion Models Via Prompt-Conditioned Interventions*** ICLR 2026. \[[preprint](https://arxiv.org/pdf/2512.08486)\] \[[project page](https://adagorgun.github.io/PCI-Project/)\]\
 ‡equal contribution
 
-:memo: Thien, DL, Nguyen, V, Quang, PT, Pham, N, Wewer, C, Nguyen, M, Tran, HH, Le, T, Luu, TM, Le, DD, Duong, VN, Fischer, J, Le, N, Le, AT, Sonntag, D, Lee, GH, Zou, J, Niepert, M, Peters, J, Nguyen, DMH, Vien, NA, ***RoboWorM: Evaluating Movement Realism, Consistency and Acceleration Affects in Embodied Video World Models*** peprint: arXiv:2610.33807, 2026. \[[preprint](https://arxiv.org/abs/2610.33807)\]
+:page_facing_up: Suhas, S, Das, A, Fischer, J, ***OneScene-Bench: Do Vision-Language Models Integrate Evidence Across Views?*** NeurIPS VLM4RWS workshop 2026. \[[PDF](https://arxiv.org/pdf/2610.38926v1)\] \[[code](https://github.com/swathisuhas/OneScene-Bench)\]
 
-:memo: Bagci, D, Schiele, B, Schaub-Meyer, S, Fischer, J, Hesse, R, ***Interpretability Without Tradeoffs: Disentangling Polysemanticity At Equal Predictive Performance*** peprint: arXiv:2605.31304, 2026. \[[preprint](https://arxiv.org/abs/2605.31304)\]
+:page_facing_up: Thien, DL, Nguyen, V, Quang, PT, Pham, N, Wewer, C, Nguyen, M, Tran, HH, Le, T, Luu, TM, Le, DD, Duong, VN, Fischer, J, Le, N, Le, AT, Sonntag, D, Lee, GH, Zou, J, Niepert, M, Peters, J, Nguyen, DMH, Vien, NA, ***RoboWorM: Evaluating Movement Realism, Consistency and Acceleration Affects in Embodied Video World Models*** CoRL "Do Robots need World Models?" workshop, 2026. \[[preprint](https://arxiv.org/abs/2610.33807)\]
 
-:memo: Micheletti, S, Fanfani, V, Vogt, J, Quackenbush, J, Fischer, J\*, Marx, A\*, Mandros, P\*, ***Large-scale, interpretable gene regulatory network inference through biologically informed matrix factorization*** peprint: bioRxiv:10.64898/2026.07.15.738791v1, 2026. \[[preprint](https://www.biorxiv.org/content/10.64898/2026.07.15.738791.full.pdf)\]
+:memo: Vo, H*, Martinez-Garcia, M*, Fischer, J, Valera, I, ***Aligned, yet distinct: Shared-Private Factorization of Multimodal Representations with Formal Guarantees*** preprint: arXiv:2611.36054, 2026. \[[preprint](https://arxiv.org/pdf/2611.36054)\]\
+\*equal contribution
+
+:memo: Niazi, D, Anani, A, Schiele, B, Fischer, J, ***Randomized Manifold Smoothing for Formal Robustness to Semantic Perturbations*** preprint: arXiv:2611.36126, 2026. \[[preprint](https://arxiv.org/pdf/2611.36126)\]
+
+
+:memo: Alshami, E, Agnihorti, S, Stammer, W, Keuper, M, Fischer, J, Schiele, B, ***CBM-Bench: Hitchhiker’s Guide to Evaluating Concept Bot-tleneck Models*** preprint: arXiv:2611.39151, 2026. \[[preprint](https://arxiv.org/pdf/2611.39151)\]
+
+:memo: Bagci, D, Schiele, B, Schaub-Meyer, S, Fischer, J, Hesse, R, ***DUNE: Disentangling Polysemantic Neurons Without Losing Predictive Performance*** preprint: arXiv:2605.31304, 2026. \[[preprint](https://arxiv.org/abs/2605.31304)\]
+
+:memo: Micheletti, S, Fanfani, V, Vogt, J, Quackenbush, J, Fischer, J\*, Marx, A\*, Mandros, P\*, ***Large-scale, interpretable gene regulatory network inference through biologically informed matrix factorization*** preprint: bioRxiv:10.64898/2026.07.15.738791v1, 2026. \[[preprint](https://www.biorxiv.org/content/10.64898/2026.07.15.738791.full.pdf)\]
 \*equal contribution
 
 :blue_book: Guebila, MB et al. ***A protocol for deploying a JupyterHub server for academic research using Netbooks as example*** Current Protocols, DOI 10.1002/cpz1.70396 Wiley, 2026. \[[Article](https://currentprotocols.onlinelibrary.wiley.com/doi/10.1002/cpz1.70396)\]
@@ -49,9 +57,9 @@ nav:
 
 :page_facing_up: Görgün, A, Schiele, B, Fischer, J, ***VITAL: More Understandable Feature Visualization through Distribution Alignment and Relevant Information Flow*** accepted at ICCV 2025. (24% acceptance rate) \[[PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Gorgun_VITAL_More_Understandable_Feature_Visualization_through_Distribution_Alignment_and_Relevant_ICCV_2025_paper.pdf)\] \[[project page](https://adagorgun.github.io/VITAL-Project/)\]
 
-:page_facing_up: Hedderich, MA, Wang, A, Zhao, R, Eichin, F, Fischer, J, Plank, B, ***What's the Difference? Supporting Users in Identifying the Effects of Prompt and Model Changes Through Token Patterns*** accepted at ACL (main conference) 2025. \[[PDF](https://aclanthology.org/2025.acl-long.985.pdf)\]
+:page_facing_up: Hedderich, MA, Wang, A, Zhao, R, Eichin, F, Fischer, J, Plank, B, ***What's the Difference? Supporting Users in Identifying the Effects of Prompt and Model Changes Through Token Patterns*** ACL (main conference) 2025. \[[PDF](https://aclanthology.org/2025.acl-long.985.pdf)\]
 
-:page_facing_up: Hesse, R, Fischer, J, Schaub-Meyer, S, Roth, S, ***Disentangling Polysemantic Channels in Convolutional Neural Networks*** accepted at CVPR workshop on Mechanistic Interpretability for Vision (MIV) 2025. \[[preprint](https://arxiv.org/abs/2504.12939)\]
+:page_facing_up: Hesse, R, Fischer, J, Schaub-Meyer, S, Roth, S, ***Disentangling Polysemantic Channels in Convolutional Neural Networks*** CVPR workshop on Mechanistic Interpretability for Vision (MIV) 2025. \[[preprint](https://arxiv.org/abs/2504.12939)\]
 
 :memo: Zhu, J, Wu, Y, Zhu, W, Cao, J, Zheng, Y, Chen, Y, Yang, X, Schiele, B, Fischer, J, Hu, X, ***LayerCake: Token-Aware Contrastive Decoding within Large Language Model Layers*** preprint: arXiv:507.04404, 2025. \[[preprint](https://arxiv.org/abs/507.04404)\]
 
@@ -63,7 +71,7 @@ nav:
 
 ### 2024
 
-:page_facing_up: Hossain, I‡, Fischer, J‡, Burkholz, R\*, Quackenbush, J\*, ***Pruning neural network models for gene regulatory dynamics using data and domain knowledge*** accepted at NeurIPS 2024. (25.8% acceptance rate, Core A*) \[[preprint](https://arxiv.org/abs/2403.04805)\]\
+:page_facing_up: Hossain, I‡, Fischer, J‡, Burkholz, R\*, Quackenbush, J\*, ***Pruning neural network models for gene regulatory dynamics using data and domain knowledge*** NeurIPS 2024. (25.8% acceptance rate, Core A*) \[[preprint](https://arxiv.org/abs/2403.04805)\]\
 ‡\*equal contribution
 
 :page_facing_up: Walter, NP, Fischer, J, Vreeken, J, ***Finding Interpretable Class-Specific Patterns through Efficient Neural Search*** AAAI Conference on Artificial Intelligence (AAAI), 2024. (23.8% acceptance rate, Core A*) \[[Article](https://ojs.aaai.org/index.php/AAAI/article/view/28756)\]
