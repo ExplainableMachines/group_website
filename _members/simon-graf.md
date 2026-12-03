@@ -5,4 +5,4 @@ description: Research Intern
 role: alumni
 ---
 
-Simon was collaborated with the group on the problem of gene perturbation modeling.
+Simon has collaborated with the group on the problem of gene perturbation modeling and has recently started researching at the Wellcome Sanger Institute in Cambridge.
