@@ -2,7 +2,7 @@
 name: Ayesha Ansar
 image: images/AyeshaAnsar_photo.jpg
 description: Research Assistant
-role: hiwi
+role: phd
 links:
    github: Ayesha-lab
 ---
