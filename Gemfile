@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 # jekyll
-gem "jekyll", "~> 4.3"
+gem "jekyll", "~> 4.3.4"
 gem "webrick", "~> 1.7"
 
 # plugins
