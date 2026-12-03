@@ -35,7 +35,7 @@ nav:
 
 :page_facing_up: Thien, DL, Nguyen, V, Quang, PT, Pham, N, Wewer, C, Nguyen, M, Tran, HH, Le, T, Luu, TM, Le, DD, Duong, VN, Fischer, J, Le, N, Le, AT, Sonntag, D, Lee, GH, Zou, J, Niepert, M, Peters, J, Nguyen, DMH, Vien, NA, ***RoboWorM: Evaluating Movement Realism, Consistency and Acceleration Affects in Embodied Video World Models*** CoRL "Do Robots need World Models?" workshop, 2026. \[[preprint](https://arxiv.org/abs/2610.33807)\]
 
-:memo: Vo, H*, Martinez-Garcia, M*, Fischer, J, Valera, I, ***Aligned, yet distinct: Shared-Private Factorization of Multimodal Representations with Formal Guarantees*** preprint: arXiv:2611.36054, 2026. \[[preprint](https://arxiv.org/pdf/2611.36054)\]\
+:memo: Vo, H\*, Martinez-Garcia, M\*, Fischer, J, Valera, I, ***Aligned, yet distinct: Shared-Private Factorization of Multimodal Representations with Formal Guarantees*** preprint: arXiv:2611.36054, 2026. \[[preprint](https://arxiv.org/pdf/2611.36054)\]\
 \*equal contribution
 
 :memo: Niazi, D, Anani, A, Schiele, B, Fischer, J, ***Randomized Manifold Smoothing for Formal Robustness to Semantic Perturbations*** preprint: arXiv:2611.36126, 2026. \[[preprint](https://arxiv.org/pdf/2611.36126)\]
