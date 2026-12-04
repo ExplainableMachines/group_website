@@ -12,7 +12,7 @@ nav:
 :page_facing_up: Pham, N, Wewer, C, Schiele, B, Fischer, J\*, Lenssen, JE\*, ***TrackTok: Object-Centric Video Tokenization with Semantically Persistent Tokens*** NeurIPS 2026. \[[preprint](https://arxiv.org/abs/2610.33857v1)\]\
 \*equal contribution
 
-:page_facing_up: Wittenmayer, K, Rao, S, Parchami-Araghi, A, Schiele, B, Fischer, J, ***CFM: Language-aligned Concept Foundation Model for Vision*** ECCV 2026. \[[Article](https://arxiv.org/abs/2601.13798)\] \[[code](https://github.com/kawi19/Insight)\]
+:page_facing_up: Wittenmayer, K, Rao, S, Parchami-Araghi, A, Schiele, B, Fischer, J, ***CFM: Language-aligned Concept Foundation Model for Vision*** ECCV 2026. \[[Article](https://arxiv.org/abs/2601.13798)\] \[[code](https://github.com/kawi19/Insight)\] \[[demo](https://concept-foundation-model.mpi-inf.mpg.de/)\]
 
 :page_facing_up: Żukowska, N, Stammer, W, Schiele, B, Fischer, J, ***Seeing Through Circuits: Faithful Mechanistic Interpretability for Vision Transformers*** ECCV 2026. \[[Article](https://link.springer.com/chapter/10.1007/978-3-032-37393-9_11)\]
 
