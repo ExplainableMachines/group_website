@@ -446,12 +446,7 @@
     <h1 id="research">
 <i class="icon fa-solid fa-microscope"></i>Research</h1>
 
-<p>Research is most fruitful (and most fun) at the intersection of different fields of research. At the core of our research is the development of methods that
-provide <em>explanations</em> for complex machine learning models, as well as the development of <em>inherently interpretable</em> machine learning models.
-We are particularly interested in getting a better understanding of how information is encoded and propagated <em>inside</em> a neural network, nowadays coined <em>mechanistic interpretability</em>, or to inform <em>inherently interpretable</em> and <em>neuro-symbolic</em>
-architecture designs.
-Our research spans from foundations to applications in practice. One focus lies on <em>extracting new scientific insights</em> from models that often surpass human experts through methods for Interpretability of Machine Learning models.
-In molecular biology we for example use explanations of models to get new knowledge about the complex genomic mechanisms driving cancer or aging.</p>
+<p>The goal of our group is to <strong>make reasoning and decision-making of machine-learned models transparent</strong>. The main motivation here is twofold. First, we would like to have <strong>control:</strong> Modern models deal with increasingly complex reasoning and tasks, such as image and video generation or reasoning over multimodal input. We - as humans - need to make sure that these models do the right thing for the right reasons, not do harm, and do not create or propagate undue biases. Examples of such issues are image generation models creating NSFW output, or large vision language models creating text that propagates harmful societal biases or hallucinate in reasoning or answer. We build new methodology to <em>understand</em>. <em>explain</em>, and <em>steer</em> their reasoning. Second, we would like to <strong>gain new knowledge</strong>: Nobel-prize winning models in science, such as AlphaFold, and foundation models in genomics ingest enourmous amounts of data enabling new, unprecedented breakthroughs. A key question is <em>which learned information or reasoning</em> enabled these breakthroughs. We build methods to <em>extract scientific insights</em> from these models that could help improve our understanding of health and disease.</p>
   </section>
 
   
@@ -466,18 +461,20 @@ In molecular biology we for example use explanations of models to get new knowle
 -->
 
 <div class="feature">
-  <a class="feature-image" aria-label="Inherently Interpretable decision-making">
-    <img src="/images/cave.png" loading="lazy" alt="Inherently Interpretable decision-making" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+  <a class="feature-image" aria-label="Concept Foundation Models">
+    <img src="/images/cfm.png" loading="lazy" alt="Concept Foundation Models" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
   </a>
   <div class="feature-text">
     
-      <p class="feature-title">Inherently Interpretable decision-making</p>
+      <p class="feature-title">Concept Foundation Models</p>
     
     
-<p><em>Inherently interpretable models</em> are key to ensure explanations that are <em>faithful</em> to the actual model decisions. Such Explanations that reveal the true decision-making of the model are key in high-stakes settings in practice,
-for example in biomedical imaging – e.g., predicting cancer risk or events based on radiological images, tissue stains, or skin screens.
-We are interested in developing new methodology that yields both highly performant but still inherently interpretable models, ensure that explanations are correctly grounded in the input image, as well as models that are inherently interpretabl while emitting other properties such as OOD robustness.
-Most recently, we have been interested in enabling inherent explanations on downstream tasks for foundation models such as CLIP, and making multimodal model reasoning, such as of Vision Language Models, more transparent.</p>
+<p><strong>Explicit Representations</strong> are a cornerstone of our work. We develop the methods to translate foundation-scale models into inherently interpretable models, where internal representations are represented by <em>human-interpretable</em>, and <em>intervenable</em> features. Such features could be <em>concepts</em>, i.e., objects, parts, attributes, or physical properties. Our specific goals here are to <em>preserve the performance</em> of the underlying large-scale model, be applicable to diverse tasks, and enable more <em>human-interpretable</em> explanations. Our recent Concept Foundation Models are an example of those, where we enable concept-based descriptions and interventions for language-aligned vision foundation models. Given the success of these lines of models, we currently explore similar concept-based representations for 3D worlds, to improve planning and navigation, and biomedical foundation models, to gain better understanding of diseases such as cancer. Moreover, we explore visual tokens explicitly encoding semantically meaningful regions, facilitating more interpretable and efficient tokenization schemes.</p>
+
+<p><img class="emoji" title=":page_facing_up:" alt=":page_facing_up:" raw="📄" src="https://github.githubassets.com/images/icons/emoji/unicode/1f4c4.png" style="vertical-align: middle; display: inline; max-width: 1em; visibility: hidden;" onload="this.style.visibility='visible'" onerror="this.replaceWith(this.getAttribute('raw'))">Wittenmayer, K, Rao, S, Parchami-Araghi, A, Schiele, B, Fischer, J, <strong><em>CFM: Language-aligned Concept Foundation Model for Vision</em></strong> ECCV 2026. [<a href="https://arxiv.org/abs/2601.13798">Article</a>] [<a href="https://github.com/kawi19/Insight">code</a>] [<a href="https://concept-foundation-model.mpi-inf.mpg.de/">demo</a>]</p>
+
+<p><img class="emoji" title=":page_facing_up:" alt=":page_facing_up:" raw="📄" src="https://github.githubassets.com/images/icons/emoji/unicode/1f4c4.png" style="vertical-align: middle; display: inline; max-width: 1em; visibility: hidden;" onload="this.style.visibility='visible'" onerror="this.replaceWith(this.getAttribute('raw'))">Pham, N, Wewer, C, Schiele, B, Fischer, J*, Lenssen, JE*, <strong><em>TrackTok: Object-Centric Video Tokenization with Semantically Persistent Tokens</em></strong> NeurIPS 2026. [<a href="https://arxiv.org/abs/2610.33857v1">preprint</a>] [<a href="https://phamleyennhi.github.io/tracktok/">project page</a>]<br>
+*equal contribution</p>
 
 
   </div>
@@ -496,20 +493,24 @@ Most recently, we have been interested in enabling inherent explanations on down
 -->
 
 <div class="feature">
-  <a class="feature-image" aria-label="Global Explanations">
-    <img src="/images/explainn.png" loading="lazy" alt="Global Explanations" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+  <a class="feature-image" aria-label="Randomized Manifold Smoothing">
+    <img src="/images/manifoldsmooth.png" loading="lazy" alt="Randomized Manifold Smoothing" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
   </a>
   <div class="feature-text">
     
-      <p class="feature-title">Global Explanations</p>
+      <p class="feature-title">Randomized Manifold Smoothing</p>
     
     
-<p><em>Post-hoc</em> explainability methods aim to provide explanations of what an already trained model, usually a neural network, learned and how it uses this information to arrive at a prediction.
-While not making a black box model fully transparent, by providing a glimpse into the black box these methods have the great advantage that they do not compromise performance, which is a desiderata for a neural network in practice. 
-A majority of post-hoc explanation approaches, however, focus on <em>instance-specific explanations</em>, giving insights into why a decision was made for a particular instance (e.g., saliency maps, GradCam, Integrated Gradients,
-LIME, …).
-We are interested in <em>faithful explanations</em> that accuratly describe the general information encoded for example by a group of neurons and discovering such feature-encoding sub-networks (<em>mechanistic circuits</em>).
-A recent focus of the group has been to also develop <em>theoretical guarantees</em>, e.g. on robustness or uncertainty, for such circuitry</p>
+<p><strong>Theoretical Guarantees for Explanations</strong> are essential grounds for human trust. We work on theoretical frameworks that <em>certify robustness and uncertainty</em> of explanations including mechanistic circuits, concept-based representation layer, and attributions. An important aspect here is <em>efficiency and scale</em> of these frameworks, as they should be applicable to existing and newly developed explanation and intervention approaches, for example on vision foundation models or large vision language models, ideally translating into practical benefits.
+Examples of such works include our certification of mechanistic circuits for stability against input perturbations, which provide strong formal guarantees that, if abstaining from unstable circuit parts, improve performance on out-of-distribution data. We further developed new theory for such certifications, which allow to certify for <em>semantic</em> rather than adversarial perturbations in the input. In relation to our work on explicit representations, we also developed concept-based vision models in which we can <em>faithfully</em> trace the exact contribution from input to an internally represented concept, and from this concept to the output decision.</p>
+
+<p>age_facing_up: Anani, A, Lorenz, T, Schiele, B, Fritz, M*, Fischer, J*, <strong><em>Certified Circuits: Stability Guarantees for Mechanistic Circuits</em></strong> ICML 2026. [<a href="https://arxiv.org/abs/2602.22968">preprint</a>] [<a href="https://alaaanani.github.io/certified-circuits">project page</a>]<br>
+*equal contribution</p>
+
+<p><img class="emoji" title=":page_facing_up:" alt=":page_facing_up:" raw="📄" src="https://github.githubassets.com/images/icons/emoji/unicode/1f4c4.png" style="vertical-align: middle; display: inline; max-width: 1em; visibility: hidden;" onload="this.style.visibility='visible'" onerror="this.replaceWith(this.getAttribute('raw'))">Parchami-Araghi, A, Rao, S, Fischer, J*, Schiele, B*, <strong><em>FaCT: Faithful Concept Traces for Explaining Neural Network Decisions</em></strong> accepted at NeurIPS 2025. (24.5% acceptence rate) [<a href="https://papers.nips.cc/paper_files/paper/2025/file/b115c688cbc8c3402f56b26333c7c53a-Paper-Conference.pdf">PDF</a>] [<a href="https://github.com/m-parchami/FaCT">code</a>]<br>
+*equal contribution</p>
+
+<p><img class="emoji" title=":memo:" alt=":memo:" raw="📝" src="https://github.githubassets.com/images/icons/emoji/unicode/1f4dd.png" style="vertical-align: middle; display: inline; max-width: 1em; visibility: hidden;" onload="this.style.visibility='visible'" onerror="this.replaceWith(this.getAttribute('raw'))">Niazi, D, Anani, A, Schiele, B, Fischer, J, <strong><em>Randomized Manifold Smoothing for Formal Robustness to Semantic Perturbations</em></strong> preprint: arXiv:2611.36126, 2026. [<a href="https://arxiv.org/pdf/2611.36126">preprint</a>]</p>
 
 
   </div>
@@ -528,43 +529,21 @@ A recent focus of the group has been to also develop <em>theoretical guarantees<
 -->
 
 <div class="feature">
-  <a class="feature-image" aria-label="Neuro-symbolic architectures">
-    <img src="/images/binaps.png" loading="lazy" alt="Neuro-symbolic architectures" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
+  <a class="feature-image" aria-label="Steering Fields">
+    <img src="/images/steeringfields.png" loading="lazy" alt="Steering Fields" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
   </a>
   <div class="feature-text">
     
-      <p class="feature-title">Neuro-symbolic architectures</p>
+      <p class="feature-title">Steering Fields</p>
     
     
-<p><em>Neuro-symbolic approaches</em> to machine learning promise full interpretability through <em>symbolic encodings</em> in a neural network that can be parsed and understood by a human domain expert. While highly interesting, these approaches remain largely theoretical, as such architectures are hard to define and even harder to optimize. We focus on recent advances for <em>binarized and ternarized neural network architectures</em> from different fields, such as ML for embedded devices, and how we can transfer these to neuro-symbolic learning. In several biological applications as well as settings with transactional data, such architectures already provide a fully interpretable approach that allows to derive new insights directly from the network.</p>
+<p><strong>Understanding and Steering Generative Models</strong> is a third pillar of our work. The underlying models we consider here are diffusion and flow-based, which behave different to the vision language models or foundation models investigated above. Yet, they play an important role for different tasks such as generating images, videos, or as world models and come with their own set of problems. We are interested in <em>understanding</em> what these models encode and derive effective <em>test-time solutions</em> based on the gained knowledge, improving editing or tackling problems such as compositional instability. Further, we aim to <em>steer</em> diffusion models to prevent harmful generations, such as violent or nude images. In our work on prompt-conditioned interventions we wanted to understand when concepts emerge during generation and show that such knowledge can be directly used to improve image editing. In Steering Fields, which extend the poular steering vectors to entire vector fields underlying flow models, we improve the safety of image generation and show excellent image editing capabilities. Besides, we are actively investigating also how such approaches can benefit science, such as safer or more targeted generation of molecules.</p>
 
+<p><img class="emoji" title=":page_facing_up:" alt=":page_facing_up:" raw="📄" src="https://github.githubassets.com/images/icons/emoji/unicode/1f4c4.png" style="vertical-align: middle; display: inline; max-width: 1em; visibility: hidden;" onload="this.style.visibility='visible'" onerror="this.replaceWith(this.getAttribute('raw'))">Facchiano, S, Lenssen, JE, Schiele, B, Stammer, W, Galasso, F*, Fischer, J*, <strong><em>Steering Fields: Adaptive Vector Fields for Safe Image Generation and Beyond</em></strong> NeurIPS 2026. [<a href="https://arxiv.org/abs/2609.39573">preprint</a>] [<a href="https://simonefacchiano.github.io/steeringfields-projectpage/">project page</a>]<br>
+*equal contribution</p>
 
-  </div>
-</div>
-  </section>
-
-  
-  
-  
-
-  <section class="background" data-size="page">
-    <!--
-  background: ;
-  dark: ;
-  size: ;
--->
-
-<div class="feature">
-  <a class="feature-image" aria-label="Sparse Neural Networks">
-    <img src="/images/pruning.png" loading="lazy" alt="Sparse Neural Networks" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
-  </a>
-  <div class="feature-text">
-    
-      <p class="feature-title">Sparse Neural Networks</p>
-    
-    
-<p><em>Sparse neural networks</em> not only provide more resource-efficient alternatives to their dense counterparts at same performance, captured by the <em>Lottery Ticket Hypothesis</em>, but also represent useful information in their network topology compared to the standard fully connected layers in dense networks.
-We focus on the question of how we can prune networks to <em>extreme sparsity</em>, and how such sparse neural networks can then yield more explainable decision-making.</p>
+<p><img class="emoji" title=":page_facing_up:" alt=":page_facing_up:" raw="📄" src="https://github.githubassets.com/images/icons/emoji/unicode/1f4c4.png" style="vertical-align: middle; display: inline; max-width: 1em; visibility: hidden;" onload="this.style.visibility='visible'" onerror="this.replaceWith(this.getAttribute('raw'))">Görgün, A‡, Sammani, F‡, Deligiannis, N, Schiele, B, Fischer, J, <strong><em>Temporal Concept Dynamics In Diffusion Models Via Prompt-Conditioned Interventions</em></strong> ICLR 2026. [<a href="https://arxiv.org/pdf/2512.08486">preprint</a>] [<a href="https://adagorgun.github.io/PCI-Project/">project page</a>]<br>
+‡equal contribution</p>
 
 
   </div>
