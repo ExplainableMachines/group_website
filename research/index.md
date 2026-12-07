@@ -41,7 +41,7 @@ The core goal of our group is to **make internal representations and reasoning o
 Examples of such works include our certification of mechanistic circuits for stability against input perturbations, which provide strong formal guarantees that, if abstaining from unstable circuit parts, improve performance on out-of-distribution data. We further developed new theory for such certifications, which allow to certify for *semantic* rather than adversarial perturbations in the input. In relation to our work on explicit representations, we also developed concept-based vision models in which we can *faithfully* trace the exact contribution from input to an internally represented concept, and from this concept to the output.
 
 
-age_facing_up: Anani, A, Lorenz, T, Schiele, B, Fritz, M\*, Fischer, J\*, ***Certified Circuits: Stability Guarantees for Mechanistic Circuits*** ICML 2026. \[[preprint](https://arxiv.org/abs/2602.22968)\] \[[project page](https://alaaanani.github.io/certified-circuits)\]\
+:page_facing_up: Anani, A, Lorenz, T, Schiele, B, Fritz, M\*, Fischer, J\*, ***Certified Circuits: Stability Guarantees for Mechanistic Circuits*** ICML 2026. \[[preprint](https://arxiv.org/abs/2602.22968)\] \[[project page](https://alaaanani.github.io/certified-circuits)\]\
 \*equal contribution
 
 :page_facing_up: Parchami-Araghi, A, Rao, S, Fischer, J\*, Schiele, B\*, ***FaCT: Faithful Concept Traces for Explaining Neural Network Decisions*** accepted at NeurIPS 2025. (24.5% acceptence rate) \[[PDF](https://papers.nips.cc/paper_files/paper/2025/file/b115c688cbc8c3402f56b26333c7c53a-Paper-Conference.pdf)\] \[[code](https://github.com/m-parchami/FaCT)\]\
