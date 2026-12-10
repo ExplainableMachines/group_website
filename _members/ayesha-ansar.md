@@ -1,7 +1,7 @@
 ---
 name: Ayesha Ansar
 image: images/AyeshaAnsar_photo.jpg
-description: Research Assistant
+description: PhD Student
 role: phd
 links:
    github: Ayesha-lab
