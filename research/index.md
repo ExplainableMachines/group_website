@@ -27,7 +27,7 @@ The core goal of our group is to **make internal representations and reasoning o
 {%
   include feature.html
   image="images/cfm.png"
-  title="Concept Foundation Models"
+  title="Explicit Representations"
   text=text
 %}
 
@@ -54,7 +54,7 @@ Examples of such works include our certification of mechanistic circuits for sta
 {%
   include feature.html
   image="images/manifoldsmooth.png"
-  title="Randomized Manifold Smoothing"
+  title="Theoretical Guarantees for Explanations"
   text=text
 %}
 
@@ -79,7 +79,7 @@ Examples of such works include our certification of mechanistic circuits for sta
 {%
   include feature.html
   image="images/steeringfields.png"
-  title="Steering Fields"
+  title="Understanding and Steering Generative Models"
   text=text
 %}
 
