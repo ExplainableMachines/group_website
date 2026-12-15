@@ -35,6 +35,8 @@ nav:
 
 :page_facing_up: Thien, DL, Nguyen, V, Quang, PT, Pham, N, Wewer, C, Nguyen, M, Tran, HH, Le, T, Luu, TM, Le, DD, Duong, VN, Fischer, J, Le, N, Le, AT, Sonntag, D, Lee, GH, Zou, J, Niepert, M, Peters, J, Nguyen, DMH, Vien, NA, ***RoboWorM: Evaluating Movement Realism, Consistency and Acceleration Affects in Embodied Video World Models*** CoRL "Do Robots need World Models?" workshop, 2026. \[[preprint](https://arxiv.org/abs/2610.33807)\]
 
+:memo: Parchami-Araghi, A, Rao, S, Wimmer, T, Fischer, J, Schiele, B, ***DescripTok: Making Vision Tokens Human-Readable*** preprint: arXiv:2612.22368, 2026. \[[preprint](https://arxiv.org/abs/2612.22368)\] \[[project page](https://m-parchami.github.io/DescripTok/)\]
+
 :memo: Vo, H\*, Martinez-Garcia, M\*, Fischer, J, Valera, I, ***Aligned, yet distinct: Shared-Private Factorization of Multimodal Representations with Formal Guarantees*** preprint: arXiv:2611.36054, 2026. \[[preprint](https://arxiv.org/pdf/2611.36054)\]\
 \*equal contribution
 
@@ -47,6 +49,8 @@ nav:
 
 :memo: Micheletti, S, Fanfani, V, Vogt, J, Quackenbush, J, Fischer, J\*, Marx, A\*, Mandros, P\*, ***Large-scale, interpretable gene regulatory network inference through biologically informed matrix factorization*** preprint: bioRxiv:10.64898/2026.07.15.738791v1, 2026. \[[preprint](https://www.biorxiv.org/content/10.64898/2026.07.15.738791.full.pdf)\]
 \*equal contribution
+
+:blue_book: Fischer, J, Shutta, KH, Chen, C, Fanfani, V, Saha, E, Mandros, P, Guebila, MB, Xiu, J, Nieva, J, Liu, S, Uprety, D, Spetzler, D, Lopes-Ramos, CM, DeMeo, D, Quackenbush, J, ***Selective loss of Y chromosomes in lung adenocarcinoma modulates the tumor immune environment through cancer/testis antigens*** to appear in Translational Oncology. \[[preprint](https://www.biorxiv.org/content/10.1101/2024.09.19.613876v1)\]
 
 :blue_book: Guebila, MB et al. ***A protocol for deploying a JupyterHub server for academic research using Netbooks as example*** Current Protocols, DOI 10.1002/cpz1.70396 Wiley, 2026. \[[Article](https://currentprotocols.onlinelibrary.wiley.com/doi/10.1002/cpz1.70396)\]
 
@@ -80,8 +84,6 @@ nav:
 ‡equal contribution
 
 :memo: Fischer, J, Ma, R, ***Sailing in high-dimensional spaces: Low-dimensional embeddings through angle preservation*** preprint: arXiv:2406.09876, 2024. \[[preprint](https://arxiv.org/abs/2406.09876)\]
-
-:memo: Fischer, J, Shutta, KH, Chen, C, Fanfani, V, Saha, E, Mandros, P, Guebila, MB, Xiu, J, Nieva, J, Liu, S, Uprety, D, Spetzler, D, Lopes-Ramos, CM, DeMeo, D, Quackenbush, J, ***Selective loss of Y chromosomes in lung adenocarcinoma modulates the tumor immune environment through cancer/testis antigens*** bioRxiv:10.1101/2024.09.19.613876v1, 2024. \[[preprint](https://www.biorxiv.org/content/10.1101/2024.09.19.613876v1)\]
 
 :memo: Mandros, P, Gallagher, I, Fanfani, V, Chen, C, Fischer, J, Ismail, A, Hsu, L, Saha, E, DeConti, DK, Quackenbush, J, ***node2vec2rank: Large Scale and Stable Graph Differential Analysis via Multi-Layer Node Embeddings and Ranking*** preprint: bioRxiv:10.1101/2024.06.16.599201v1, 2024. \[[preprint](https://www.biorxiv.org/content/10.1101/2024.06.16.599201v1)\]
 
