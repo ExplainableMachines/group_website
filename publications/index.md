@@ -37,6 +37,8 @@ nav:
 
 :memo: Parchami-Araghi, A, Rao, S, Wimmer, T, Fischer, J, Schiele, B, ***DescripTok: Making Vision Tokens Human-Readable*** preprint: arXiv:2612.22368, 2026. \[[preprint](https://arxiv.org/abs/2612.22368)\] \[[project page](https://m-parchami.github.io/DescripTok/)\]
 
+:memo: Dokania, S, Pham, N, Slusallek, P, Schiele, B, Fischer, J, ***ToMATOS: Tokens Meaningfully Aligned to Object Semantics*** peprint: arXiv:2612.24770, 2026. \[[preprint](https://arxiv.org/abs/2612.24770)\] \[[project page](https://shubham1810.github.io/ToMATOS/)\]
+
 :memo: Vo, H\*, Martinez-Garcia, M\*, Fischer, J, Valera, I, ***Aligned, yet distinct: Shared-Private Factorization of Multimodal Representations with Formal Guarantees*** preprint: arXiv:2611.36054, 2026. \[[preprint](https://arxiv.org/pdf/2611.36054)\]\
 \*equal contribution
 
