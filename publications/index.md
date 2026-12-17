@@ -5,6 +5,16 @@ nav:
   tooltip: Published works
 ---
 
+### 2027
+
+
+:memo: Niazi, D, Anani, A, Schiele, B, Fischer, J, ***Randomized Manifold Smoothing for Formal Robustness to Semantic Perturbations*** accepted at ICLR, 2027. \[[preprint](https://arxiv.org/pdf/2611.36126)\]
+
+:memo: Dokania, S, Pham, N, Slusallek, P, Schiele, B, Fischer, J, ***ToMATOS: Tokens Meaningfully Aligned to Object Semantics*** accepted at ICLR, 2027. \[[preprint](https://arxiv.org/abs/2612.24770)\] \[[project page](https://shubham1810.github.io/ToMATOS/)\]
+
+:memo: Bagci, D, Schiele, B, Schaub-Meyer, S, Fischer, J, Hesse, R, ***DUNE: Disentangling Polysemantic Neurons Without Losing Predictive Performance*** accepted at ICLR, 2027. \[[preprint](https://arxiv.org/abs/2605.31304)\]
+
+
 ### 2026
 :page_facing_up: Facchiano, S, Lenssen, JE, Schiele, B, Stammer, W, Galasso, F\*, Fischer, J\*, ***Steering Fields: Adaptive Vector Fields for Safe Image Generation and Beyond*** NeurIPS 2026. \[[preprint](https://arxiv.org/abs/2609.39573)\] \[[project page](https://simonefacchiano.github.io/steeringfields-projectpage/)\]\
 \*equal contribution
@@ -37,17 +47,10 @@ nav:
 
 :memo: Parchami-Araghi, A, Rao, S, Wimmer, T, Fischer, J, Schiele, B, ***DescripTok: Making Vision Tokens Human-Readable*** preprint: arXiv:2612.22368, 2026. \[[preprint](https://arxiv.org/abs/2612.22368)\] \[[project page](https://m-parchami.github.io/DescripTok/)\]
 
-:memo: Dokania, S, Pham, N, Slusallek, P, Schiele, B, Fischer, J, ***ToMATOS: Tokens Meaningfully Aligned to Object Semantics*** peprint: arXiv:2612.24770, 2026. \[[preprint](https://arxiv.org/abs/2612.24770)\] \[[project page](https://shubham1810.github.io/ToMATOS/)\]
-
 :memo: Vo, H\*, Martinez-Garcia, M\*, Fischer, J, Valera, I, ***Aligned, yet distinct: Shared-Private Factorization of Multimodal Representations with Formal Guarantees*** preprint: arXiv:2611.36054, 2026. \[[preprint](https://arxiv.org/pdf/2611.36054)\]\
 \*equal contribution
 
-:memo: Niazi, D, Anani, A, Schiele, B, Fischer, J, ***Randomized Manifold Smoothing for Formal Robustness to Semantic Perturbations*** preprint: arXiv:2611.36126, 2026. \[[preprint](https://arxiv.org/pdf/2611.36126)\]
-
-
 :memo: Alshami, E, Agnihorti, S, Stammer, W, Keuper, M, Fischer, J, Schiele, B, ***CBM-Bench: Hitchhiker’s Guide to Evaluating Concept Bot-tleneck Models*** preprint: arXiv:2611.39151, 2026. \[[preprint](https://arxiv.org/pdf/2611.39151)\]
-
-:memo: Bagci, D, Schiele, B, Schaub-Meyer, S, Fischer, J, Hesse, R, ***DUNE: Disentangling Polysemantic Neurons Without Losing Predictive Performance*** preprint: arXiv:2605.31304, 2026. \[[preprint](https://arxiv.org/abs/2605.31304)\]
 
 :memo: Micheletti, S, Fanfani, V, Vogt, J, Quackenbush, J, Fischer, J\*, Marx, A\*, Mandros, P\*, ***Large-scale, interpretable gene regulatory network inference through biologically informed matrix factorization*** preprint: bioRxiv:10.64898/2026.07.15.738791v1, 2026. \[[preprint](https://www.biorxiv.org/content/10.64898/2026.07.15.738791.full.pdf)\]
 \*equal contribution
